@@ -1,0 +1,17 @@
+# dsh-sulphur3-workflows bundle patch
+# 安装：plugin_manager install_bundle（target 指向本包目录或打包好的 tgz）
+# 激活后会把 workflows/ 里的 15 个 Sulphur3 清单写进
+# ~/.dsh/dsh-short-video-studio/workflows/，并合并以下配置项到
+# ~/.dsh/dsh-short-video-studio.json（合并而非覆盖）：
+#   preferred      → 视频能力默认走 sulphur3 家族
+#   baseUrl        → 仅当下面填了非空值时写入
+#   assetOverrides → 可选：给内置 H3 家族指定本机 ComfyUI 上实际存在的权重文件名
+- insert:
+    - id: sulphur3-workflows
+      name: 'dsh-sulphur3-workflows'
+      config:
+        install: true
+        prefer: true
+        force: false
+        baseUrl: ''
+        assetOverrides: {}

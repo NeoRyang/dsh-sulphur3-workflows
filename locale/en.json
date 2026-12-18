@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sulphur3 video workflow pack",
+    "description": "Installs 15 Sulphur3 video workflow presets (image-to-video, first/last-frame, text-to-video, multi-image multi-audio reference, audio-driven avatar; fast, balanced and quality each) into dsh-short-video-studio's user workflow directory and makes them the preferred video implementations. Requires dsh-short-video-studio >= 1.19.0. After activation, confirm with comfy_list_workflows that the sulphur3-* families are available. The Sulphur3 weights and custom nodes are not bundled and must exist on your ComfyUI server (see README). Configurable fields: install / prefer / force / baseUrl / assetOverrides. Disabling the bundle stops future installs and merges; already written manifests and config remain."
+  }
+}

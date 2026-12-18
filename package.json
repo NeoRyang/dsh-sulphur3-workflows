@@ -1,0 +1,47 @@
+{
+  "name": "dsh-sulphur3-workflows",
+  "version": "1.0.0",
+  "description": "DSH 插件：把 Sulphur3 融合模型的 15 个视频工作流（图生视频 / 首尾帧 / 文生视频 / 多图多音频 / 音频驱动数字人 × 三档）安装进 dsh-short-video-studio 的用户工作流目录，并设为默认视频实现。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "workflows",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "tools/*.py",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "sulphur3",
+    "minimax-h3",
+    "comfyui",
+    "short-video",
+    "workflow"
+  ],
+  "license": "MIT"
+}

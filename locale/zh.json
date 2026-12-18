@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sulphur3 视频工作流包",
+    "description": "把 15 个 Sulphur3 视频工作流清单（图生视频 / 首尾帧 / 文生视频 / 多图多音频参考 / 音频驱动数字人，各 fast·balanced·quality 三档）安装到 dsh-short-video-studio 的用户工作流目录，并把它们设为视频能力的首选实现。需已安装 dsh-short-video-studio ≥ 1.19.0。激活后用 comfy_list_workflows 确认 sulphur3-* 家族可用。工作流所需的 Sulphur3 权重与自定义节点不在包内，需在 ComfyUI 服务器上自备（见 README）。可配置项见插件行 config：install / prefer / force / baseUrl / assetOverrides。关闭插件只停止后续安装与合并，已写入的清单与配置保留。"
+  }
+}
