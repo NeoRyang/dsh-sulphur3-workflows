@@ -70,7 +70,7 @@ DeepSeek Harness（DSH）插件：把 **Sulphur3 融合模型**的 15 个视频�
 ### 方式 A：从 GitHub clone 后作为本地插件安装
 
 ```bash
-git clone https://github.com/<你的账号>/dsh-sulphur3-workflows.git
+git clone https://github.com/NeoRyang/dsh-sulphur3-workflows.git
 ```
 
 - DSH 网页 GUI → **插件（Plugins）** → **添加插件** → 选择这个目录；或

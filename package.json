@@ -43,5 +43,13 @@
     "short-video",
     "workflow"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NeoRyang/dsh-sulphur3-workflows.git"
+  },
+  "homepage": "https://github.com/NeoRyang/dsh-sulphur3-workflows#readme",
+  "bugs": {
+    "url": "https://github.com/NeoRyang/dsh-sulphur3-workflows/issues"
+  }
 }
